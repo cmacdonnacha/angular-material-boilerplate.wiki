@@ -5,6 +5,7 @@ Anyway, here's how you'd do it:
 1. Copy the `about` folder and paste it into the `app` folder.
 2. Rename the folder. Let's call it `contactUs` as an example.
 3. Rename all of the files by replacing "about" with "contactUs". You should end up with something like this:
+<br>
 ![contactUs feature folder](http://i.imgur.com/pgZY2NV.png)
 4. Open each file and replace "about" with "contactUs". Note: casing may vary in each file i.e contactUs, ContactUs.
 5. Open `app.js` and add the new module `app.contactUs` to the bottom the list of dependencies. 
