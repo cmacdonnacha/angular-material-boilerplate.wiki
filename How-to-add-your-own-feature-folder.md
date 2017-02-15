@@ -1,5 +1,3 @@
-##How to add a new component
-
 As you can see in this boilerpate project we have 6 sample feature folders: `about`, `layout`, `shared`, `sidenav`, `todo` and `toolbar`. Well, what would you do if you wanted to add your own feature? For now, you have to copy and paste one of the sample features and manually rename the files and contents, but hopefully I'll automate this process in the future. 
 
 Anyway, here's how you'd do it:
