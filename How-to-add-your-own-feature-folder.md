@@ -10,9 +10,8 @@ Anyway, here's how you'd do it:
 4. Open each file and replace "about" with "contactUs". Note: casing may vary in each file i.e contactUs, ContactUs.
 5. Open `app.js` and add the new module `app.contactUs` to the bottom the list of dependencies. 
 6. Open `sidenav.service.js` and add the new Contact Us menu item. It should look like this: 
-
+<br>
 ![Contact Us  menu item](http://i.imgur.com/PtLNd5t.png)
-
 7. Run the `npm start` task.
 8. The app should load.
 9. Click on the "Contact Us" menu item.
