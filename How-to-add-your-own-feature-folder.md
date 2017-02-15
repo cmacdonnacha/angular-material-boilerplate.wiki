@@ -5,10 +5,12 @@ Anyway, here's how you'd do it:
 1. Copy the `about` folder and paste it into the `app` folder.
 2. Rename the folder. Let's call it `contactUs` as an example.
 3. Rename all of the files by replacing "about" with "contactUs". You should end up with something like this:
+
 ![contactUs feature folder](http://i.imgur.com/pgZY2NV.png)
 4. Open each file and replace "about" with "contactUs". Note: casing may vary in each file i.e contactUs, ContactUs.
 5. Open `app.js` and add the new module `app.contactUs` to the bottom the list of dependencies. 
 6. Open `sidenav.service.js` and add the new Contact Us menu item. It should look like this: 
+
 ![Contact Us  menu item](http://i.imgur.com/PtLNd5t.png)
 7. Run the `npm start` task.
 8. The app should load.
